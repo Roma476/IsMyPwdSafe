@@ -46,7 +46,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Roma476/IsMyPwdSafe"
+Homepage = "https://roma476.github.io/IsMyPwdSafe/"
+Source = "https://github.com/Roma476/IsMyPwdSafe"
 Documentation = "https://github.com/Roma476/IsMyPwdSafe#readme"
 Repository = "https://github.com/Roma476/IsMyPwdSafe"
 Issues = "https://github.com/Roma476/IsMyPwdSafe/issues"

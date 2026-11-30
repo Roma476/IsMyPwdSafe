@@ -15,6 +15,7 @@
 <p align="center">
   <a href="https://pypi.org/project/ismypwdsafe/"><img alt="PyPI version" src="https://img.shields.io/pypi/v/ismypwdsafe?style=for-the-badge&color=63e6b4"></a>
   <a href="https://pypi.org/project/ismypwdsafe/"><img alt="Install with pipx" src="https://img.shields.io/badge/pipx_install-ismypwdsafe-729dff?style=for-the-badge&logo=pypi&logoColor=white"></a>
+  <a href="https://roma476.github.io/IsMyPwdSafe/"><img alt="Website" src="https://img.shields.io/badge/website-live-63e6b4?style=for-the-badge&logo=githubpages&logoColor=white"></a>
 </p>
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)

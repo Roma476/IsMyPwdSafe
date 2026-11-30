@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://roma476.github.io/IsMyPwdSafe/sitemap.xml
